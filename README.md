@@ -81,6 +81,9 @@ Algorithm_Programmers/
 * [2차원으로 만들기](<./CSharp/Convert_to_2D_Array.md>)
 * [진료순서 정하기](<./CSharp/Emergency_Ranking.md>) 
 * [모스부호(1)](<./CSharp/Morse_Code_1.md>)
+* [컨트롤제트](<./CSharp/Control_Z.md>)
+* [구슬을 나누는 경우의 수](<./CSharp/Number_of_Ways_to_Divide_Marbles.md>)
+* [직사각형 넓이 계산](<./CSharp/Rectangle_Area_Calculation.md>)
 #### Level 0
 * [수 나누기(//= 연산자)](<./Python/Number_Split.md>)
 * [심폐소생술(range() 활용)](<./Python/CPR.md>)
@@ -143,4 +146,8 @@ Algorithm_Programmers/
 * [2차원으로 만들기](<./CSharp/Convert_to_2D_Array.md>)
 * [진료순서 정하기](<./CSharp/Emergency_Ranking.md>) 
 * [모스부호(1)](<./CSharp/Morse_Code_1.md>)
+* [컨트롤제트](<./CSharp/Control_Z.md>)
+* [구슬을 나누는 경우의 수](<./CSharp/Number_of_Ways_to_Divide_Marbles.md>)
+* [직사각형 넓이 계산](<./CSharp/Rectangle_Area_Calculation.md>)
+
 - (추가 예정)
