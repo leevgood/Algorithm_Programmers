@@ -39,7 +39,7 @@ Algorithm_Programmers/
 22. [문자 개수 세기(알파벳 정수화 활용)](<CSharp/Count_Characters.md>) 123
 23. [리스트 자르기(배열 슬라이싱 활용)](<CSharp/List_Slicing.md>) 123
 24. [조건에 맞게 수열 변환하기2(bool 자료형 활용)](<CSharp/Sequence_Transformation2.md>) 1
-25. [A 강조하기(new string(array) 활용)](<CSharp/Emphasize_A.md>) 
+25. [A 강조하기(new string(array) 활용)](<CSharp/Emphasize_A.md>) 1
 26. [특정한 문자를 대문자로 바꾸기(char.ToUpper() 활용)](<CSharp/Change_Characters_to_Capital_Letters.md>)
 27. [특정 문자열로 끝나는 가장 긴 부분 문자열 찾기(LastIndexOf() 활용)](<CSharp/Longest_Substring.md>)
 28. [문자열이 몇 번 등장하는지 세기(Substring() 활용)](<CSharp/String_Count.md>)
