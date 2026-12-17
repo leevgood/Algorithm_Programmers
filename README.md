@@ -42,7 +42,7 @@ Algorithm_Programmers/
 25. [A 강조하기(new string(array) 활용)](<CSharp/Emphasize_A.md>) 1
 26. [특정한 문자를 대문자로 바꾸기(char.ToUpper() 활용)](<CSharp/Change_Characters_to_Capital_Letters.md>) 1
 27. [특정 문자열로 끝나는 가장 긴 부분 문자열 찾기(LastIndexOf() 활용)](<CSharp/Longest_Substring.md>) 1
-28. [문자열이 몇 번 등장하는지 세기(Substring() 활용)](<CSharp/String_Count.md>)
+28. [문자열이 몇 번 등장하는지 세기(Substring() 활용)](<CSharp/String_Count.md>) 1
 29. [공백으로 구분하기(LINQ Where 활용)](<CSharp/String_Split.md>)
 30. [세 개의 구분자(StringSplitOptions.RemoveEmptyEntries 활용)](<CSharp/String_Split_2.md>)
 31. [빈 배열에 추가, 삭제하기(RemoveAt() 활용)](<CSharp/Array_Add_Delete.md>)
