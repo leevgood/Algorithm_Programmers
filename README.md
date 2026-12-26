@@ -48,7 +48,7 @@ Algorithm_Programmers/
 31. [빈 배열에 추가, 삭제하기(RemoveAt() 활용)](<CSharp/Array_Add_Delete.md>) 123
 32. [배열의 길이를 2의 거듭제곱으로 만들기(Array.Copy() 활용)](<CSharp/Array_Length.md>) 123
 33. [문자열 묶기(new int[31] 활용)](<CSharp/String_Binding.md>) 1
-34. [전국 대회 선발 고사(Enumerable.Range() 활용)](<CSharp/National_Competition_Selection.md>)
+34. [전국 대회 선발 고사(Enumerable.Range() 활용)](<CSharp/National_Competition_Selection.md>) 1
 35. [두 수의 합(StringBuilder 활용)](<CSharp/Sum_of_Two_Numbers.md>)
 36. [배열의 원소 삭제하기(arr.Contains() 활용)](<CSharp/Array_Delete.md>)
 37. [그림확대(new string(c,k) 활용)](<CSharp/Zoom_In.md>)
