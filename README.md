@@ -51,7 +51,7 @@ Algorithm_Programmers/
 34. [전국 대회 선발 고사(Enumerable.Range() 활용)](<CSharp/National_Competition_Selection.md>) 1
 35. [두 수의 합(StringBuilder 활용)](<CSharp/Sum_of_Two_Numbers.md>) 1
 36. [배열의 원소 삭제하기(arr.Contains() 활용)](<CSharp/Array_Delete.md>) 123
-37. [그림확대(new string(c,k) 활용)](<CSharp/Zoom_In.md>)
+37. [그림확대(new string(c,k) 활용)](<CSharp/Zoom_In.md>) 1
 38. [l로 만들기(str.Select(x=>x-'l'>0? a:b) 활용)](<CSharp/Make_l.md>)
 39. [특별한 이차원 배열 1(int[,] arr = new int[n,n] 활용)](<CSharp/Special_2D_Array_1.md>)
 40. [정사각형으로 만들기(Math.Max() 활용)](<CSharp/Make_Square.md>)
